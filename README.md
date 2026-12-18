@@ -6,9 +6,21 @@ A lightweight, production-tested starter kit for **OpenAI Codex CLI** and **VS C
 
 ## What's Included
 
+- **`configs/codex.config.toml`**: Ready-to-use OpenAI Codex CLI configuration (`wire_api = "responses"`) for [ZorixAI](https://zorixai.cn/codex).
+- **`configs/claude-code.env.sh`**: Ready-to-use Claude Code Anthropic Messages setup (`ANTHROPIC_BASE_URL="https://zorixai.cn"`, no `/v1` suffix).
+- **`configs/cursor-cline.md`**: Base URL & routing group reference for Cursor, Cline, and Roo Code.
+- **`scripts/check_endpoint.py`**: Zero-dependency Base URL & protocol diagnostic CLI that detects `/v1/v1` 404 mistakes, verifies origin reachability, and tests live API keys.
 - **`templates/AGENTS.fullstack.md`**: Concise repository guardrails (tech stack, minimal diff discipline, verification commands) that reduce hallucinations and unintended refactors.
-- **`templates/config.example.toml`**: Clean multi-provider setup compatible with standard OpenAI Responses API endpoints (including unified OpenAI/Claude/Gemini gateways such as [ZorixAI](https://zorixai.cn)).
 - **`docs/troubleshooting.md`**: Quick fixes for Windows PowerShell UTF-8 BOM issues, `PATH` errors, `401 Unauthorized`, and context bloat.
+
+> 💡 Looking for live model pricing inside your AI agent? Check out our companion MCP server: [`zorixai-price-mcp`](https://github.com/xvhaoran778-cyber/zorixai-price-mcp) · Live pricing table: [zorixai.cn/pricing](https://zorixai.cn/pricing)
+
+### Verify Your Base URL in 3 Seconds
+
+```bash
+python scripts/check_endpoint.py --base-url https://api.zorixai.cn/v1 --protocol openai
+python scripts/check_endpoint.py --base-url https://zorixai.cn --protocol anthropic
+```
 
 ## Quick Start
 

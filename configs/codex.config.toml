@@ -1,0 +1,13 @@
+# OpenAI Codex CLI configuration for ZorixAI (Responses API)
+# Save to ~/.codex/config.toml (Windows: %USERPROFILE%\.codex\config.toml)
+# Set environment variable: export ZORIX_API_KEY="sk-your-key"
+
+model_provider = "zorix"
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+
+[model_providers.zorix]
+name = "ZorixAI"
+base_url = "https://zorixai.cn/v1"
+env_key = "ZORIX_API_KEY"
+wire_api = "responses"
