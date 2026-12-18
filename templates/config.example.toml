@@ -1,0 +1,11 @@
+# Copy to ~/.codex/config.toml (Windows: C:\Users\<USER>\.codex\config.toml)
+# Ensure the file is saved as UTF-8 WITHOUT BOM.
+
+model_provider = "zorixai"
+model = "gpt-5-codex"
+
+[model_providers.zorixai]
+name = "ZorixAI"
+base_url = "https://zorixai.cn/v1"
+env_key = "ZORIX_API_KEY"
+wire_api = "responses"
