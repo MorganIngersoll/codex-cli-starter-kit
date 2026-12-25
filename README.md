@@ -13,7 +13,7 @@ A lightweight, production-tested starter kit for **OpenAI Codex CLI** and **VS C
 - **`templates/AGENTS.fullstack.md`**: Concise repository guardrails (tech stack, minimal diff discipline, verification commands) that reduce hallucinations and unintended refactors.
 - **`docs/troubleshooting.md`**: Quick fixes for Windows PowerShell UTF-8 BOM issues, `PATH` errors, `401 Unauthorized`, and context bloat.
 
-> 💡 Looking for live model pricing inside your AI agent? Check out our companion MCP server: [`zorixai-price-mcp`](https://github.com/xvhaoran778-cyber/zorixai-price-mcp) · Live pricing table: [zorixai.cn/pricing](https://zorixai.cn/pricing)
+> 💡 Looking for live model pricing inside your AI agent? Check out our companion MCP server: [`zorixai-price-mcp`](https://github.com/MorganIngersoll/zorixai-price-mcp) · Live pricing table: [zorixai.cn/pricing](https://zorixai.cn/pricing) · Machine-readable JSON: [`/api/public/pricing`](https://zorixai.cn/api/public/pricing) & [`/.well-known/ai-pricing.json`](https://zorixai.cn/.well-known/ai-pricing.json)
 
 ### Verify Your Base URL in 3 Seconds
 
