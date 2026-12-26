@@ -79,6 +79,11 @@ codex
 - [Codex CLI 零基础安装与配置完整指南](https://gpt.haotuglobal.cn/blog/codex-beginner-guide)
 - [ChatGPT Plus / Pro 5x / Pro 200 与按量 API 编程额度对比实测](https://gpt.haotuglobal.cn/blog/chatgpt-pro-5x-vs-pro-200-codex-guide)
 - [ChatGPT 各档位套餐横向对比与选型 FAQ](https://gpt.haotuglobal.cn/blog/chatgpt-plans-comparison-faq)
+- [Claude Code vs Codex CLI 2026 实测与双修方案](https://github.com/MorganIngersoll/codex-chatgpt-china-guide/blob/main/docs/claude-code-vs-codex-cli-2026.md)
+- [Prompt Caching + LiteLLM Proxy + Roo Code 降本实战](https://github.com/MorganIngersoll/codex-chatgpt-china-guide/blob/main/docs/prompt-caching-litellm-roo-code-cost-guide-2026.md)
+- [API 中转 401/403/404/429 与 Responses API 排错手册](https://github.com/MorganIngersoll/codex-chatgpt-china-guide/blob/main/docs/ai-api-relay-401-403-404-429-responses-api-fix-2026.md)
+- [OpenAI / Codex 接码与 Team 掉队续费避坑](https://github.com/MorganIngersoll/codex-chatgpt-china-guide/blob/main/docs/openai-codex-phone-verify-team-renew-2026.md)
+- [English Guide: Claude Code vs Codex CLI API & USDT Workflow](https://github.com/MorganIngersoll/codex-chatgpt-china-guide/blob/main/docs/claude-code-codex-cli-api-workflow-en-2026.md)
 
 ## Disclaimer
 
